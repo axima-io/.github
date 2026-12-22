@@ -11,8 +11,8 @@ Axima 是一個由 [Alan Chan (@alanchan-io)](https://github.com/alanchan-io) �
 
 ## 三條技術線 / Three lines
 
-- **可驗證壓縮 / Verifiable compression** — 確定性、CJK 準確的上下文壓縮，附保真度量測與可逆還原。入口：[axima-compress](https://github.com/alanchan-io/axima-compress)、[axima-agent-flux](https://github.com/alanchan-io/axima-agent-flux)
-- **Agent 生態 / Agent ecosystem** — 一組 `axima-agent-*` 小模組：快取、成本、評估、流程、護欄等，各自獨立、零依賴。入口：[axima-agent](https://github.com/alanchan-io/axima-agent)
+- **可驗證壓縮 / Verifiable compression** — 確定性、CJK 準確的上下文壓縮，附保真度量測與可逆還原。入口：[axima-compress](https://github.com/axima-io/axima-compress)、[axima-agent-flux](https://github.com/axima-io/axima-agent-flux)
+- **Agent 生態 / Agent ecosystem** — 一組 `axima-agent-*` 小模組：快取、成本、評估、流程、護欄等，各自獨立、零依賴。入口：[axima-agent](https://github.com/axima-io/axima-agent)
 - **WebGPU 渲染 / WebGPU rendering** — PrismRT 渲染模組與即時示範。入口：[Axima-RT](https://github.com/alanchan-io/Axima-RT)（[live demo](https://alanchan-io.github.io/Axima-RT/)）
 
 ## 快速開始 / Quick start
@@ -27,8 +27,8 @@ pip install axima
 
 ## 說明 / Notes
 
-- 目前各模組的倉庫暫時仍放在 [@alanchan-io](https://github.com/alanchan-io) 個人帳號下，這個組織頁面是系列的門面與索引；搬遷會分階段進行，不會一次過改動所有連結。
+- 各模組倉庫已搬到這個組織下；總入口 [Axima](https://github.com/alanchan-io/Axima)、文件中心與 RT demo 暫時仍在 [@alanchan-io](https://github.com/alanchan-io)，舊連結會自動跳轉到新位置。
 - 全部模組以純標準庫打包、零依賴為目標，並附 CI 測試。
 - 個人網站：[alanchan-io.github.io](https://alanchan-io.github.io)
 
-*Repositories currently live under [@alanchan-io](https://github.com/alanchan-io); this organization is the series' front door and index. Migration, if it happens, will be staged so links keep working.*
+*Module repositories now live in this organization; the main [Axima](https://github.com/alanchan-io/Axima) entry point, docs and RT demo remain under [@alanchan-io](https://github.com/alanchan-io) for now. Old links redirect automatically.*

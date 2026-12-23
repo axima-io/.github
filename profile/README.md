@@ -21,9 +21,9 @@ Axima 是一個由 [Alan Chan (@alanchan-io)](https://github.com/alanchan-io) �
 pip install axima
 ```
 
-總入口與完整模組索引：[alanchan-io/Axima](https://github.com/alanchan-io/Axima) · 文件中心：[Axima-DOCS](https://github.com/alanchan-io/Axima-DOCS) · 線上試玩：[壓縮 demo](https://alanchan-io.github.io/Axima-DOCS/demo.html)
+總入口與完整模組索引：[alanchan-io/Axima](https://github.com/alanchan-io/Axima) · 文件中心：[Axima-DOCS](https://github.com/axima-io/Axima-DOCS) · 線上試玩：[壓縮 demo](https://axima-io.github.io/Axima-DOCS/demo.html)
 
-*Start at [alanchan-io/Axima](https://github.com/alanchan-io/Axima) for the full module index, or try the [browser demo](https://alanchan-io.github.io/Axima-DOCS/demo.html).*
+*Start at [alanchan-io/Axima](https://github.com/alanchan-io/Axima) for the full module index, or try the [browser demo](https://axima-io.github.io/Axima-DOCS/demo.html).*
 
 ## 說明 / Notes
 

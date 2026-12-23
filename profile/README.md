@@ -13,7 +13,7 @@ Axima 是一個由 [Alan Chan (@alanchan-io)](https://github.com/alanchan-io) �
 
 - **可驗證壓縮 / Verifiable compression** — 確定性、CJK 準確的上下文壓縮，附保真度量測與可逆還原。入口：[axima-compress](https://github.com/axima-io/axima-compress)、[axima-agent-flux](https://github.com/axima-io/axima-agent-flux)
 - **Agent 生態 / Agent ecosystem** — 一組 `axima-agent-*` 小模組：快取、成本、評估、流程、護欄等，各自獨立、零依賴。入口：[axima-agent](https://github.com/axima-io/axima-agent)
-- **WebGPU 渲染 / WebGPU rendering** — PrismRT 渲染模組與即時示範。入口：[Axima-RT](https://github.com/alanchan-io/Axima-RT)（[live demo](https://alanchan-io.github.io/Axima-RT/)）
+- **WebGPU 渲染 / WebGPU rendering** — PrismRT 渲染模組與即時示範。入口：[Axima-RT](https://github.com/axima-io/Axima-RT)（[live demo](https://axima-io.github.io/Axima-RT/)）
 
 ## 快速開始 / Quick start
 

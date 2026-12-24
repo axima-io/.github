@@ -3,7 +3,7 @@
   <h1>Axima</h1>
 </div>
 
-本组织用于存放开源项目。成员可在本组织下自由创建仓库（公开或私有），独立开展自己的项目，不受现有仓库约束，并对自己创建的仓库拥有完整管理权。
+本组织用于存放开源项目，不限领域，欢迎任何方向的项目。成员可在本组织下自由创建仓库（公开或私有），独立开展自己的项目，不受现有仓库约束，并对自己创建的仓库拥有完整管理权。
 
 有意加入者，请在[招募帖](https://github.com/orgs/axima-io/discussions/1)下留言。
 
@@ -27,7 +27,7 @@ pip install axima
 
 ## 参与贡献 / Contributing
 
-欢迎新成员参与。可从以下简单步骤开始：
+欢迎新成员参与，不限于任何特定领域。若想参与现有仓库，可从以下步骤开始：
 
 - 交流与提问：[Discussions](https://github.com/orgs/axima-io/discussions)
 - 寻找任务：[good first issues](https://github.com/search?q=org%3Aaxima-io+label%3A%22good+first+issue%22+is%3Aopen&type=issues)（适合首次贡献的小型任务）
@@ -37,7 +37,7 @@ pip install axima
 ## 说明 / Notes
 
 - 各模块仓库均位于本组织下，请采用上表中的仓库地址。
-- 所有模块以纯标准库打包、零第三方依赖为目标，并附带 CI 测试。
+- 上述现有仓库以纯标准库打包、零第三方依赖为目标，并附带 CI 测试；新成员自建的仓库不受此约束。
 - 个人网站：[alanchan-io.github.io](https://alanchan-io.github.io)
 
-*English: This organization hosts open-source projects. See the repository table above for the current addresses, and [CONTRIBUTING](https://github.com/axima-io/.github/blob/main/CONTRIBUTING.md) for how to participate.*
+*English: This organization hosts open-source projects of any kind, with no restriction on domain. Members may freely create repositories and pursue their own projects. See the repository table above for current addresses, and [CONTRIBUTING](https://github.com/axima-io/.github/blob/main/CONTRIBUTING.md) for how to participate.*

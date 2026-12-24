@@ -32,3 +32,4 @@ pip install axima
 - 個人網站：[alanchan-io.github.io](https://alanchan-io.github.io)
 
 *Module repositories now live in this organization; the main [Axima](https://github.com/axima-io/Axima) entry point, docs and RT demo remain under [@alanchan-io](https://github.com/alanchan-io) for now. Old links redirect automatically.*
+- 成員規則 / Membership: [GOVERNANCE](https://github.com/axima-io/.github/blob/main/GOVERNANCE.md) — 尊重他人，其餘自由；邀請制，暫不公開招人。 *Respect others, freedom otherwise; invitation only, no open recruitment for now.*

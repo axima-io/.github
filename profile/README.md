@@ -27,14 +27,14 @@ pip install axima
 
 ## 點參與 / Get involved
 
-歡迎新手，唔使識晒先入嚟——維護者都係邊學邊做。由最細嗰步開始就得：
+**熱烈歡迎新手！** 唔使識晒先入嚟——維護者都係邊學邊做。由最細嗰步開始就得：
 
 - **傾偈、問問題**：[Discussions](https://github.com/orgs/axima-io/discussions)
 - **搵嘢做**：[good first issues](https://github.com/search?q=org%3Aaxima-io+label%3A%22good+first+issue%22+is%3Aopen&type=issues)——細任務，啱第一次貢獻
 - **點貢獻**：[CONTRIBUTING](https://github.com/axima-io/.github/blob/main/CONTRIBUTING.md)——報 bug、改文件、加測試、小功能都可以；可以用 AI 輔助，跟返倉庫規則就得
 - **成員規則**：[GOVERNANCE](https://github.com/axima-io/.github/blob/main/GOVERNANCE.md)——尊重他人，其餘自由。貢獻過、相處得嚟，會邀請入團體一齊做
 
-*Newcomers welcome — the maintainer is learning too. Start small: say hi in [Discussions](https://github.com/orgs/axima-io/discussions), pick a [good first issue](https://github.com/search?q=org%3Aaxima-io+label%3A%22good+first+issue%22+is%3Aopen&type=issues), or read [CONTRIBUTING](https://github.com/axima-io/.github/blob/main/CONTRIBUTING.md). Rules are light: respect other people, freedom otherwise ([GOVERNANCE](https://github.com/axima-io/.github/blob/main/GOVERNANCE.md)). Contributors who stick around get invited to join the org.*
+*Beginners warmly welcome — the maintainer is learning too. Start small: say hi in [Discussions](https://github.com/orgs/axima-io/discussions), pick a [good first issue](https://github.com/search?q=org%3Aaxima-io+label%3A%22good+first+issue%22+is%3Aopen&type=issues), or read [CONTRIBUTING](https://github.com/axima-io/.github/blob/main/CONTRIBUTING.md). Rules are light: respect other people, freedom otherwise ([GOVERNANCE](https://github.com/axima-io/.github/blob/main/GOVERNANCE.md)). Contributors who stick around get invited to join the org.*
 
 ## 說明 / Notes
 
@@ -43,3 +43,8 @@ pip install axima
 - 個人網站：[alanchan-io.github.io](https://alanchan-io.github.io)
 
 *All module repositories live in this organization. Old links redirect automatically.*
+
+## 語言與導航 / Languages & navigation
+
+- [繁體中文](https://github.com/axima-io/.github/blob/main/README.zh-TW.md) · [English](https://github.com/axima-io/.github/blob/main/README.en.md)
+- [CONTRIBUTING](https://github.com/axima-io/.github/blob/main/CONTRIBUTING.md) · [GOVERNANCE](https://github.com/axima-io/.github/blob/main/GOVERNANCE.md) · [CODE_OF_CONDUCT](https://github.com/axima-io/.github/blob/main/CODE_OF_CONDUCT.md) · [SECURITY](https://github.com/axima-io/.github/blob/main/SECURITY.md) · [SUPPORT](https://github.com/axima-io/.github/blob/main/SUPPORT.md)

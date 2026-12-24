@@ -1,8 +1,10 @@
 # Membership
 
 Axima is maintained by Alan Chan ([@alanchan-io](https://github.com/alanchan-io)),
-who is still learning. Membership is by invitation only, and there is no open
-recruitment at the moment.
+who is still learning. Anyone is welcome to contribute — start with a
+discussion, an issue, or a pull request. Membership is by invitation:
+contributors who stick around and get along with everyone get invited to
+join the organization.
 
 We keep the rules light. The most important one is simple:
 
@@ -39,7 +41,7 @@ the owner may remove their membership. That is the whole rulebook.
 
 ## 繁體中文簡介
 
-入團係邀請制，而家唔公開招人。規則好簡單，最重要係**尊重他人**：對人友善、
+任何人都可以參與貢獻，由 Discussions、issue 或 PR 開始；入團係邀請制，貢獻過、相處得嚟嘅人會獲邀加入團體。規則好簡單，最重要係**尊重他人**：對人友善、
 對新手有耐性、批評代碼唔好批評人，唔好騷擾、歧視、刷屏或公開人哋私隱。
 貢獻幾多、幾時貢獻都自由，唔活躍都冇問題，隨時可以退團；可以用 AI 輔助，
 跟返每個倉庫嘅規則，需要披露時披露。底線只有幾條：唔好未經同意刪／改人哋

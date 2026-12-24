@@ -21,15 +21,25 @@ Axima 是一個由 [Alan Chan (@alanchan-io)](https://github.com/alanchan-io) �
 pip install axima
 ```
 
-總入口與完整模組索引：[alanchan-io/Axima](https://github.com/axima-io/Axima) · 文件中心：[Axima-DOCS](https://github.com/axima-io/Axima-DOCS) · 線上試玩：[壓縮 demo](https://axima-io.github.io/Axima-DOCS/demo.html)
+總入口與完整模組索引：[axima-io/Axima](https://github.com/axima-io/Axima) · 文件中心：[Axima-DOCS](https://github.com/axima-io/Axima-DOCS) · 線上試玩：[壓縮 demo](https://axima-io.github.io/Axima-DOCS/demo.html)
 
-*Start at [alanchan-io/Axima](https://github.com/axima-io/Axima) for the full module index, or try the [browser demo](https://axima-io.github.io/Axima-DOCS/demo.html).*
+*Start at [axima-io/Axima](https://github.com/axima-io/Axima) for the full module index, or try the [browser demo](https://axima-io.github.io/Axima-DOCS/demo.html).*
+
+## 點參與 / Get involved
+
+歡迎新手，唔使識晒先入嚟——維護者都係邊學邊做。由最細嗰步開始就得：
+
+- **傾偈、問問題**：[Discussions](https://github.com/orgs/axima-io/discussions)
+- **搵嘢做**：[good first issues](https://github.com/search?q=org%3Aaxima-io+label%3A%22good+first+issue%22+is%3Aopen&type=issues)——細任務，啱第一次貢獻
+- **點貢獻**：[CONTRIBUTING](https://github.com/axima-io/.github/blob/main/CONTRIBUTING.md)——報 bug、改文件、加測試、小功能都可以；可以用 AI 輔助，跟返倉庫規則就得
+- **成員規則**：[GOVERNANCE](https://github.com/axima-io/.github/blob/main/GOVERNANCE.md)——尊重他人，其餘自由。貢獻過、相處得嚟，會邀請入團體一齊做
+
+*Newcomers welcome — the maintainer is learning too. Start small: say hi in [Discussions](https://github.com/orgs/axima-io/discussions), pick a [good first issue](https://github.com/search?q=org%3Aaxima-io+label%3A%22good+first+issue%22+is%3Aopen&type=issues), or read [CONTRIBUTING](https://github.com/axima-io/.github/blob/main/CONTRIBUTING.md). Rules are light: respect other people, freedom otherwise ([GOVERNANCE](https://github.com/axima-io/.github/blob/main/GOVERNANCE.md)). Contributors who stick around get invited to join the org.*
 
 ## 說明 / Notes
 
-- 各模組倉庫已搬到這個組織下；總入口 [Axima](https://github.com/axima-io/Axima)、文件中心與 RT demo 暫時仍在 [@alanchan-io](https://github.com/alanchan-io)，舊連結會自動跳轉到新位置。
+- 各模組倉庫都在這個組織下，舊連結會自動跳轉到新位置。
 - 全部模組以純標準庫打包、零依賴為目標，並附 CI 測試。
 - 個人網站：[alanchan-io.github.io](https://alanchan-io.github.io)
 
-*Module repositories now live in this organization; the main [Axima](https://github.com/axima-io/Axima) entry point, docs and RT demo remain under [@alanchan-io](https://github.com/alanchan-io) for now. Old links redirect automatically.*
-- 成員規則 / Membership: [GOVERNANCE](https://github.com/axima-io/.github/blob/main/GOVERNANCE.md) — 尊重他人，其餘自由；邀請制，暫不公開招人。 *Respect others, freedom otherwise; invitation only, no open recruitment for now.*
+*All module repositories live in this organization. Old links redirect automatically.*
